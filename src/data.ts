@@ -15,9 +15,15 @@ export const profile = {
   resume: '', // TODO 可选：简历 PDF 链接，留空则不显示按钮
 }
 
+/** 核心亮点：显示在左侧最显眼的位置，建议 3 条，每条一句话 */
+export const strengths = [
+  { title: 'Java 后端', desc: 'Spring Boot + MyBatis-Plus 开发票务、图库后端' },
+  { title: '数据与并发', desc: 'MySQL 建模、Redis 缓存，关注库存扣减与防超卖' },
+  { title: 'AI 辅助开发', desc: '用 Vibe Coding 从 0 到 1 交付全栈产品' },
+]
+
 export const about = [
-  '我是一名专注于 Java 后端方向的开发者，熟悉 Spring Boot 生态，做过票务系统、图库平台等后端项目，关注接口设计、数据一致性与并发场景下的库存控制。',
-  '同时我积极拥抱 AI 编程工具，尝试用 Vibe Coding 的方式快速搭建全栈产品，把更多精力放在需求拆解、架构把控与问题排查上。我相信持续动手实践是最好的学习方式。',
+  '专注 Java 后端方向，用 Spring Boot 做过票务系统、图库平台等项目，关注接口设计、数据一致性与并发场景下的库存控制。同时积极使用 AI 编程工具快速搭建全栈产品，把精力放在需求拆解与问题排查上。',
 ]
 
 export type SkillGroup = { title: string; items: string[] }

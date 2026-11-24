@@ -1,4 +1,4 @@
-@import "tailwindcss";
+﻿@import "tailwindcss";
 
 @theme {
   --font-sans: "Inter", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
@@ -18,15 +18,4 @@ body {
   background:
     radial-gradient(600px circle at 15% 10%, rgb(99 102 241 / 0.18), transparent 60%),
     radial-gradient(500px circle at 85% 30%, rgb(236 72 153 / 0.12), transparent 60%);
-}
-
-/* 滚动进入时的淡入动画 */
-.reveal {
-  opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
-}
-.reveal.visible {
-  opacity: 1;
-  transform: none;
 }
