@@ -1,4 +1,4 @@
-/**
+﻿/**
  * ============================================================
  *  网站的所有内容都在这个文件里 —— 想改文字，只改这里就行
  * ============================================================
@@ -11,7 +11,7 @@ export const profile = {
   tagline: '用 Spring Boot 构建可靠的后端服务，也在用 AI 加速学习现代前端。',
   location: '中国', // TODO
   email: 'you@example.com', // TODO
-  github: 'https://github.com/your-name', // TODO
+  github: 'https://github.com/godda123',
   resume: '', // TODO 可选：简历 PDF 链接，留空则不显示按钮
 }
 
