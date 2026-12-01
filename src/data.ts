@@ -64,15 +64,15 @@ export const projects: Project[] = [
     name: 'Ticket System Plus',
     subtitle: '演出票务系统 · 后端',
     description:
-      '面向演出售票场景的后端服务，包含活动查询、票档库存与下单流程，由 JPA 初版重构为 MyBatis-Plus，重点解决并发下单的超卖问题。',
+      '面向演出售票场景的后端服务，包含活动查询、下单、订单查询与取消流程，由 JPA 初版重构为 MyBatis-Plus，重点解决并发下单的超卖问题。',
     highlights: [
       '条件 UPDATE 原子扣减库存，数据库层面防止超卖',
-      '@Transactional 保证扣库存与生成订单的一致性，失败自动回滚',
-      '全局异常处理，按业务场景返回统一错误响应',
-      '分层架构：Controller / Service / Mapper / DTO',
+      '取消订单按状态条件更新，防止重复取消导致库存被多次恢复',
+      '@Transactional 保证库存变更与订单状态一致，失败自动回滚',
+      '全局异常处理，按业务场景返回统一错误响应；分层架构清晰',
     ],
     tech: ['Java 21', 'Spring Boot', 'MyBatis-Plus', 'MySQL'],
-    github: '', // TODO 仓库创建并推送后填：https://github.com/godda123/ticket-system-plus
+    github: 'https://github.com/godda123/ticket-system-plus',
     featured: true,
   },
   {
@@ -87,6 +87,6 @@ export const projects: Project[] = [
       '沉淀 API 对接、功能清单等项目文档，管理 AI 开发过程',
     ],
     tech: ['AI 辅助编程', 'React', 'TypeScript', 'Tailwind CSS', 'Node.js / Express', 'Supabase'],
-    github: '', // TODO 仓库设为 Public 后填：https://github.com/godda123/pet
+    github: 'https://github.com/godda123/pet',
   },
 ]
