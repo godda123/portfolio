@@ -41,6 +41,8 @@ function Sidebar({ active }: { active: string }) {
       <div>
         <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl">{profile.name}</h1>
         <h2 className="mt-3 text-lg font-semibold text-indigo-300">{profile.role}</h2>
+        <p className="mt-2 text-sm text-slate-300">{profile.school}</p>
+        <p className="mt-1 text-sm text-slate-300">{profile.intent}</p>
         <p className="mt-3 max-w-sm leading-relaxed text-slate-400">{profile.tagline}</p>
 
         {/* 核心亮点 */}

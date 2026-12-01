@@ -2,28 +2,29 @@
  * ============================================================
  *  网站的所有内容都在这个文件里 —— 想改文字，只改这里就行
  * ============================================================
- *  标了 TODO 的地方请换成你自己的真实信息
+ *  标了 TODO 的地方是还没填的信息
  */
 
 export const profile = {
-  name: '你的名字', // TODO
-  role: 'Java 后端开发 · 全栈学习中',
-  tagline: '用 Spring Boot 构建可靠的后端服务，也在用 AI 加速学习现代前端。',
-  location: '中国', // TODO
-  email: 'you@example.com', // TODO
+  name: 'Guoda',
+  role: 'Java 后端开发',
+  tagline: '用 Spring Boot 构建可靠的后端服务，关注接口设计与数据一致性，也在用 AI 加速学习与开发。',
+  school: '惠州学院 · 软件工程 · 本科 2028 届',
+  intent: '求职意向：Java 后端实习 · 深圳',
+  email: '3137671142@qq.com',
   github: 'https://github.com/godda123',
   resume: '', // TODO 可选：简历 PDF 链接，留空则不显示按钮
 }
 
 /** 核心亮点：显示在左侧最显眼的位置，建议 3 条，每条一句话 */
 export const strengths = [
-  { title: 'Java 后端', desc: 'Spring Boot + MyBatis-Plus 开发票务、图库后端' },
-  { title: '数据与并发', desc: 'MySQL 建模、Redis 缓存，关注库存扣减与防超卖' },
+  { title: 'Java 后端', desc: 'Spring Boot + MyBatis-Plus 开发票务系统后端' },
+  { title: '数据与并发', desc: 'MySQL 建模，原子扣减库存与事务防超卖' },
   { title: 'AI 辅助开发', desc: '用 Vibe Coding 从 0 到 1 交付全栈产品' },
 ]
 
 export const about = [
-  '专注 Java 后端方向，用 Spring Boot 做过票务系统、图库平台等项目，关注接口设计、数据一致性与并发场景下的库存控制。同时积极使用 AI 编程工具快速搭建全栈产品，把精力放在需求拆解与问题排查上。',
+  '惠州学院软件工程专业在读（2028 届），专注 Java 后端方向。用 Spring Boot 做过票务系统，关注接口设计、数据一致性与并发场景下的库存控制。同时积极使用 AI 编程工具快速搭建全栈产品，把精力放在需求拆解与问题排查上。',
 ]
 
 export type SkillGroup = { title: string; items: string[] }
@@ -34,16 +35,16 @@ export const skills: SkillGroup[] = [
     items: ['Java 21', 'Spring Boot', 'Spring MVC', 'MyBatis-Plus', 'Spring Data JPA', 'RESTful API'],
   },
   {
-    title: '数据 & 中间件',
-    items: ['MySQL', 'Redis', 'PostgreSQL (Supabase)'],
+    title: '数据库',
+    items: ['MySQL'],
   },
   {
-    title: '前端',
-    items: ['TypeScript', 'React', 'Vue 3', 'Vite', 'Tailwind CSS', 'Ant Design Vue'],
+    title: 'AI 辅助开发',
+    items: ['Vibe Coding', 'React + TypeScript（AI 辅助）'],
   },
   {
     title: '工具',
-    items: ['Git', 'Maven', 'IntelliJ IDEA', 'Knife4j / Swagger', 'AI 辅助编程'],
+    items: ['Git / GitHub', 'Maven', 'IntelliJ IDEA'],
   },
 ]
 
@@ -63,15 +64,15 @@ export const projects: Project[] = [
     name: 'Ticket System Plus',
     subtitle: '演出票务系统 · 后端',
     description:
-      '面向演出售票场景的后端服务，包含活动管理、票务库存与下单流程，在初版基础上重构为 MyBatis-Plus + Redis 架构。',
+      '面向演出售票场景的后端服务，包含活动查询、票档库存与下单流程，由 JPA 初版重构为 MyBatis-Plus，重点解决并发下单的超卖问题。',
     highlights: [
-      '活动查询与下单接口，DTO 参数校验',
-      '独立库存表管理票档余量，防止超卖',
-      '引入 Redis 支撑热点数据访问',
-      '全局异常处理，统一错误响应格式',
+      '条件 UPDATE 原子扣减库存，数据库层面防止超卖',
+      '@Transactional 保证扣库存与生成订单的一致性，失败自动回滚',
+      '全局异常处理，按业务场景返回统一错误响应',
+      '分层架构：Controller / Service / Mapper / DTO',
     ],
-    tech: ['Spring Boot', 'MyBatis-Plus', 'MySQL', 'Redis'],
-    github: '', // TODO
+    tech: ['Java 21', 'Spring Boot', 'MyBatis-Plus', 'MySQL'],
+    github: '', // TODO 仓库创建并推送后填：https://github.com/godda123/ticket-system-plus
     featured: true,
   },
   {
@@ -86,19 +87,6 @@ export const projects: Project[] = [
       '沉淀 API 对接、功能清单等项目文档，管理 AI 开发过程',
     ],
     tech: ['AI 辅助编程', 'React', 'TypeScript', 'Tailwind CSS', 'Node.js / Express', 'Supabase'],
-    github: '', // TODO 填仓库地址
-  },
-  {
-    name: '云图库平台',
-    subtitle: '图片管理平台 · 前后端分离（学习项目）',
-    description:
-      '跟随教程完成的前后端分离图库项目，用于系统学习企业级后端工程规范。',
-    highlights: [
-      '统一响应封装、业务异常与错误码体系',
-      '分页请求、跨域配置、AOP 切面',
-      'Knife4j 生成在线接口文档',
-    ],
-    tech: ['Spring Boot', 'MyBatis-Plus', 'Vue 3', 'Ant Design Vue', 'Pinia'],
-    github: '', // TODO
+    github: '', // TODO 仓库设为 Public 后填：https://github.com/godda123/pet
   },
 ]
